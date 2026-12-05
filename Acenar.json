@@ -1,0 +1,72 @@
+{
+ "format_version": "1.8.0",
+ "skinurl": 2,
+ "animations": {
+  "animation.Acenar": {
+   "loop": false,
+   "smooth": true,
+   "animation_length": 2,
+   "bones": {
+    "head": {
+     "rotation": {
+      "0.000": [
+       0,
+       0,
+       0
+      ],
+      "1.000": [
+       0,
+       0,
+       6
+      ],
+      "2.000": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "right_arm": {
+     "rotation": {
+      "0.000": [
+       0,
+       0,
+       0
+      ],
+      "0.400": [
+       0,
+       0,
+       150
+      ],
+      "0.700": [
+       0,
+       0,
+       125
+      ],
+      "1.000": [
+       0,
+       0,
+       155
+      ],
+      "1.300": [
+       0,
+       0,
+       125
+      ],
+      "1.600": [
+       0,
+       0,
+       150
+      ],
+      "2.000": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   "music": "https://dl.dropboxusercontent.com/scl/fi/9w5c8omdav44t8goc8wux/Them-Changes.ogg?rlkey=x501vp5byheyd4bbfdnuwn94i&st=0e23s93f"
+  }
+ }
+}
